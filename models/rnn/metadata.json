@@ -1,0 +1,17 @@
+{
+  "architecture": "rnn",
+  "threshold": 0.1932952105998993,
+  "input_shape": [
+    3,
+    23
+  ],
+  "parameters": 1569,
+  "config": {
+    "architecture": "rnn",
+    "max_epochs": 25,
+    "batch_size": 256,
+    "learning_rate": 0.001,
+    "patience": 5,
+    "seed": 42
+  }
+}

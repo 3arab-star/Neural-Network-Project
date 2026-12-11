@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bank marketing demo</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #152938; background: #eef3f4; font: 1rem/1.5 system-ui, sans-serif; }
+    main { width: min(58rem, calc(100% - 2rem)); margin: 2.5rem auto; }
+    h1 { margin: 0; line-height: 1.2; }
+    form { padding: 1.5rem; border: 1px solid #cddbdc; border-radius: 1rem; background: #fff; }
+    .fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem; }
+    label { display: flex; flex-direction: column; justify-content: flex-end; gap: .3rem; font-weight: 600; }
+    select, input, button { font: inherit; border-radius: .4rem; padding: .6rem; }
+    input, select { width: 100%; border: 1px solid #73858c; color: inherit; background: white; }
+    button { margin-top: 1.4rem; padding: .6rem 1rem; border: 0; background: #126353; color: white; font-weight: 700; cursor: pointer; }
+    :focus-visible { outline: .2rem solid #235fc2; outline-offset: .1rem; }
+    .result { margin: 1rem 0 0; padding: 1rem; background: #e1f5eb; border-radius: .4rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Term deposit subscription</h1>
+    <p>Edit the example customer details to get a prediction from the saved model.</p>
+    <form method="post">
+      <div class="fields">{{fields}}</div>
+      <button type="submit">Predict subscription</button>
+      {{result}}
+    </form>
+  </main>
+</body>
+</html>

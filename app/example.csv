@@ -1,0 +1,2 @@
+age,job,marital,education,default,balance,housing,loan,contact,day,month,campaign,pdays,previous,poutcome
+42,management,married,tertiary,no,1500,yes,no,cellular,15,may,1,-1,0,unknown

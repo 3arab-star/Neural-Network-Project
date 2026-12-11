@@ -1,0 +1,6 @@
+dataset_row,subscription_score,age,balance,day,campaign,pdays,previous,job,marital,education,default,housing,loan,contact,month,poutcome
+25322,0.01735541,35.0,1055.0,18.0,2.0,-1.0,0.0,blue-collar,married,secondary,no,no,no,unknown,nov,unknown
+42326,0.020165639,40.0,764.0,17.0,1.0,-1.0,0.0,admin.,married,tertiary,no,yes,no,unknown,nov,unknown
+38725,0.02122794,35.0,205.0,15.0,7.0,312.0,1.0,blue-collar,married,secondary,no,yes,yes,cellular,may,failure
+11351,0.021566754,41.0,219.0,18.0,3.0,-1.0,0.0,blue-collar,married,primary,no,no,yes,unknown,jun,unknown
+24174,0.022538137,49.0,3608.0,13.0,1.0,-1.0,0.0,admin.,married,secondary,no,yes,no,unknown,nov,unknown

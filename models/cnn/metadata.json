@@ -1,0 +1,17 @@
+{
+  "architecture": "cnn",
+  "threshold": 0.1837901920080185,
+  "input_shape": [
+    3,
+    23
+  ],
+  "parameters": 1297,
+  "config": {
+    "architecture": "cnn",
+    "max_epochs": 25,
+    "batch_size": 256,
+    "learning_rate": 0.001,
+    "patience": 5,
+    "seed": 42
+  }
+}
