@@ -1,0 +1,10 @@
+error_type,category,count
+false_negative,No previous contact,222
+false_negative,Other campaign history,65
+false_negative,Repeated contacts,37
+false_negative,Unknown contact channel,77
+false_positive,No previous contact,255
+false_positive,Other campaign history,121
+false_positive,Previous campaign success,89
+false_positive,Repeated contacts,22
+false_positive,Unknown contact channel,5

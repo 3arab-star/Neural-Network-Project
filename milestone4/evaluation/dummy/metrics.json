@@ -1,0 +1,28 @@
+{
+  "threshold": 0.5,
+  "accuracy": 0.8830728398702448,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": 0.0,
+  "roc_auc": 0.5,
+  "average_precision": 0.11692716012975524,
+  "tn": 5989,
+  "fp": 0,
+  "fn": 793,
+  "tp": 0,
+  "macro_f1": 0.4689530968600736,
+  "per_class": {
+    "no": {
+      "precision": 0.8830728398702448,
+      "recall": 1.0,
+      "f1-score": 0.9379061937201472,
+      "support": 5989.0
+    },
+    "yes": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 793.0
+    }
+  }
+}

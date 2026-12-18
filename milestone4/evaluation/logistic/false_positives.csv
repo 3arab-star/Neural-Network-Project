@@ -1,0 +1,6 @@
+dataset_row,subscription_score,age,balance,day,campaign,pdays,previous,job,marital,education,default,housing,loan,contact,month,poutcome
+41580,0.9224863449498087,31.0,64.0,15.0,1.0,105.0,2.0,student,single,tertiary,no,no,no,cellular,sep,success
+43317,0.9191937280872052,32.0,1619.0,17.0,1.0,321.0,2.0,management,single,tertiary,no,no,no,cellular,mar,success
+45098,0.8936771098023093,44.0,11115.0,25.0,1.0,185.0,4.0,technician,single,unknown,no,no,no,cellular,oct,success
+43303,0.875577536293331,42.0,1205.0,15.0,1.0,188.0,2.0,management,married,tertiary,no,no,no,telephone,mar,success
+43340,0.8723175962992873,37.0,1458.0,22.0,1.0,326.0,1.0,technician,married,secondary,no,no,no,cellular,mar,success

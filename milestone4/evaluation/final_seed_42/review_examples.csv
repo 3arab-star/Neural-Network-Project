@@ -1,0 +1,25 @@
+dataset_row,age,balance,day,campaign,pdays,previous,job,marital,education,default,housing,loan,contact,month,poutcome,actual,predicted,p_yes,confidence,error_type,category,distance
+43340,37.0,1458.0,22.0,1.0,326.0,1.0,technician,married,secondary,no,no,no,cellular,mar,success,0,1,0.7740363,0.7740363,false_positive,Previous campaign success,0.59188426
+43317,32.0,1619.0,17.0,1.0,321.0,2.0,management,single,tertiary,no,no,no,cellular,mar,success,0,1,0.7705629,0.7705629,false_positive,Previous campaign success,0.58841085
+44027,30.0,314.0,29.0,1.0,204.0,6.0,student,single,secondary,no,no,no,cellular,jun,success,0,1,0.76778334,0.76778334,false_positive,Previous campaign success,0.5856313
+44777,62.0,4608.0,14.0,1.0,186.0,1.0,admin.,married,secondary,no,no,no,cellular,sep,success,0,1,0.76023287,0.76023287,false_positive,Previous campaign success,0.57808083
+42577,32.0,914.0,29.0,1.0,197.0,1.0,services,married,secondary,no,no,no,cellular,dec,success,0,1,0.75667405,0.75667405,false_positive,Previous campaign success,0.574522
+42709,76.0,2991.0,25.0,1.0,95.0,2.0,retired,married,tertiary,no,no,no,cellular,jan,success,0,1,0.75276816,0.75276816,false_positive,Previous campaign success,0.5706161
+41507,40.0,732.0,9.0,1.0,139.0,4.0,admin.,married,secondary,no,no,no,cellular,sep,success,0,1,0.7507529,0.7507529,false_positive,Previous campaign success,0.5686009
+42711,62.0,243.0,25.0,1.0,280.0,1.0,retired,married,secondary,no,no,no,cellular,jan,success,0,1,0.7490233,0.7490233,false_positive,Previous campaign success,0.5668713
+44678,60.0,12980.0,3.0,2.0,182.0,1.0,admin.,married,secondary,no,no,no,cellular,sep,success,0,1,0.7485137,0.7485137,false_positive,Previous campaign success,0.56636167
+42753,69.0,4572.0,27.0,2.0,92.0,3.0,retired,divorced,secondary,no,no,no,cellular,jan,success,0,1,0.7443596,0.7443596,false_positive,Previous campaign success,0.5622076
+43303,42.0,1205.0,15.0,1.0,188.0,2.0,management,married,tertiary,no,no,no,telephone,mar,success,0,1,0.7407336,0.7407336,false_positive,Previous campaign success,0.5585816
+43423,80.0,8304.0,6.0,1.0,118.0,11.0,retired,married,secondary,no,no,no,telephone,apr,success,0,1,0.7380629,0.7380629,false_positive,Previous campaign success,0.5559109
+9134,53.0,104.0,5.0,1.0,-1.0,0.0,housemaid,married,primary,no,no,yes,unknown,jun,unknown,1,0,0.015512056,0.98448795,false_negative,Unknown contact channel,0.16664
+7916,31.0,0.0,30.0,12.0,-1.0,0.0,unemployed,divorced,primary,no,yes,no,unknown,may,unknown,1,0,0.018445967,0.98155403,false_negative,Unknown contact channel,0.16370608
+6773,28.0,292.0,28.0,1.0,-1.0,0.0,management,married,secondary,no,yes,no,unknown,may,unknown,1,0,0.019253222,0.9807468,false_negative,Unknown contact channel,0.16289882
+12357,27.0,-413.0,27.0,6.0,-1.0,0.0,blue-collar,married,primary,no,no,yes,unknown,jun,unknown,1,0,0.020149069,0.97985095,false_negative,Unknown contact channel,0.16200298
+3378,41.0,-306.0,15.0,1.0,-1.0,0.0,admin.,married,primary,no,yes,no,unknown,may,unknown,1,0,0.021719038,0.97828096,false_negative,Unknown contact channel,0.16043301
+18072,44.0,-156.0,30.0,2.0,-1.0,0.0,housemaid,married,primary,no,no,yes,cellular,jul,unknown,1,0,0.023108492,0.9768915,false_negative,No previous contact,0.15904355
+11510,55.0,2152.0,19.0,2.0,-1.0,0.0,housemaid,married,primary,no,no,no,unknown,jun,unknown,1,0,0.023403037,0.97659695,false_negative,Unknown contact channel,0.15874901
+11351,41.0,219.0,18.0,3.0,-1.0,0.0,blue-collar,married,primary,no,no,yes,unknown,jun,unknown,1,0,0.023833722,0.97616625,false_negative,Unknown contact channel,0.15831833
+7281,56.0,589.0,29.0,2.0,-1.0,0.0,technician,married,secondary,no,yes,no,unknown,may,unknown,1,0,0.023963941,0.9760361,false_negative,Unknown contact channel,0.1581881
+891,53.0,-291.0,7.0,1.0,-1.0,0.0,services,divorced,primary,no,yes,yes,unknown,may,unknown,1,0,0.024337593,0.9756624,false_negative,Unknown contact channel,0.15781446
+1124,29.0,199.0,7.0,4.0,-1.0,0.0,management,married,tertiary,no,yes,yes,unknown,may,unknown,1,0,0.02435072,0.9756493,false_negative,Unknown contact channel,0.15780133
+3294,59.0,320.0,15.0,1.0,-1.0,0.0,blue-collar,married,primary,no,yes,no,unknown,may,unknown,1,0,0.025077473,0.97492254,false_negative,Unknown contact channel,0.15707457
