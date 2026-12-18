@@ -1,0 +1,5 @@
+{
+  "model": "DummyClassifier",
+  "strategy": "most_frequent",
+  "threshold": 0.5
+}

@@ -1,0 +1,32 @@
+{
+  "run_id": "tune_optimizer_sgd",
+  "role": "tuning",
+  "date_utc": "2026-12-18T19:28:52+00:00",
+  "author": "Project team",
+  "model": "mlp",
+  "split_seed": 42,
+  "config": {
+    "learning_rate": 0.001,
+    "batch_size": 256,
+    "optimizer": "sgd",
+    "depth": 2,
+    "dropout": 0.15,
+    "activation": "relu",
+    "class_weights": false,
+    "l2": 0.0001,
+    "seed": 42,
+    "max_epochs": 20,
+    "patience": 4
+  },
+  "training_seconds": 1.5577455000020564,
+  "parameters": 2177,
+  "epochs": 5,
+  "best_epoch": 1,
+  "threshold": 0.3483893573284149,
+  "train_loss": 0.6342437644959498,
+  "train_f1": 0.20741524178858922,
+  "val_loss": 0.6343058632269827,
+  "val_f1": 0.2124914207275223,
+  "val_pr_auc": 0.12309762835502625,
+  "train_pr_auc": 0.11747822910547256
+}

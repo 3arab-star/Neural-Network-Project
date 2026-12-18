@@ -1,0 +1,32 @@
+{
+  "run_id": "reference",
+  "role": "reference",
+  "date_utc": "2026-12-18T19:28:18+00:00",
+  "author": "Project team",
+  "model": "mlp",
+  "split_seed": 42,
+  "config": {
+    "learning_rate": 0.001,
+    "batch_size": 256,
+    "optimizer": "adam",
+    "depth": 2,
+    "dropout": 0.15,
+    "activation": "relu",
+    "class_weights": false,
+    "l2": 0.0001,
+    "seed": 42,
+    "max_epochs": 20,
+    "patience": 4
+  },
+  "training_seconds": 4.913194599997951,
+  "parameters": 2177,
+  "epochs": 20,
+  "best_epoch": 20,
+  "threshold": 0.18435724079608917,
+  "train_loss": 0.2822389715699908,
+  "train_f1": 0.4948213360952874,
+  "val_loss": 0.28815773339702044,
+  "val_f1": 0.4855072463768116,
+  "val_pr_auc": 0.4459102153778076,
+  "train_pr_auc": 0.4446520507335663
+}

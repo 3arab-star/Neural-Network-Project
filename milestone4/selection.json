@@ -1,0 +1,17 @@
+{
+  "selected_run": "tune_batch_size_128",
+  "config": {
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "optimizer": "adam",
+    "depth": 2,
+    "dropout": 0.15,
+    "activation": "relu",
+    "class_weights": false,
+    "l2": 0.0001,
+    "seed": 42,
+    "max_epochs": 20,
+    "patience": 4
+  },
+  "selection_rule": "Highest validation F1, then validation PR-AUC; tuning runs only"
+}

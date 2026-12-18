@@ -1,0 +1,32 @@
+{
+  "run_id": "tune_learning_rate_0.003",
+  "role": "tuning",
+  "date_utc": "2026-12-18T19:28:29+00:00",
+  "author": "Project team",
+  "model": "mlp",
+  "split_seed": 42,
+  "config": {
+    "learning_rate": 0.003,
+    "batch_size": 256,
+    "optimizer": "adam",
+    "depth": 2,
+    "dropout": 0.15,
+    "activation": "relu",
+    "class_weights": false,
+    "l2": 0.0001,
+    "seed": 42,
+    "max_epochs": 20,
+    "patience": 4
+  },
+  "training_seconds": 4.488035999995191,
+  "parameters": 2177,
+  "epochs": 18,
+  "best_epoch": 14,
+  "threshold": 0.20718370378017426,
+  "train_loss": 0.27821237782966934,
+  "train_f1": 0.5,
+  "val_loss": 0.28499829844277935,
+  "val_f1": 0.48484848484848486,
+  "val_pr_auc": 0.4564054012298584,
+  "train_pr_auc": 0.4543856382369995
+}

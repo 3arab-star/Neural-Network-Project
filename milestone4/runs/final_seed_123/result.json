@@ -1,0 +1,32 @@
+{
+  "run_id": "final_seed_123",
+  "role": "final_seed",
+  "date_utc": "2026-12-18T19:30:13+00:00",
+  "author": "Project team",
+  "model": "mlp",
+  "split_seed": 42,
+  "config": {
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "optimizer": "adam",
+    "depth": 2,
+    "dropout": 0.15,
+    "activation": "relu",
+    "class_weights": false,
+    "l2": 0.0001,
+    "seed": 123,
+    "max_epochs": 20,
+    "patience": 4
+  },
+  "training_seconds": 8.44252460001735,
+  "parameters": 2177,
+  "epochs": 20,
+  "best_epoch": 20,
+  "threshold": 0.20332379639148712,
+  "train_loss": 0.2800114856530866,
+  "train_f1": 0.4937127729980146,
+  "val_loss": 0.28621771944932534,
+  "val_f1": 0.48672019765287217,
+  "val_pr_auc": 0.44811952114105225,
+  "train_pr_auc": 0.44850385189056396
+}

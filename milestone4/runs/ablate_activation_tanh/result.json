@@ -1,0 +1,32 @@
+{
+  "run_id": "ablate_activation_tanh",
+  "role": "ablation",
+  "date_utc": "2026-12-18T19:29:10+00:00",
+  "author": "Project team",
+  "model": "mlp",
+  "split_seed": 42,
+  "config": {
+    "learning_rate": 0.001,
+    "batch_size": 256,
+    "optimizer": "adam",
+    "depth": 2,
+    "dropout": 0.15,
+    "activation": "tanh",
+    "class_weights": false,
+    "l2": 0.0001,
+    "seed": 42,
+    "max_epochs": 20,
+    "patience": 4
+  },
+  "training_seconds": 4.824381600017659,
+  "parameters": 2177,
+  "epochs": 20,
+  "best_epoch": 20,
+  "threshold": 0.18934257328510284,
+  "train_loss": 0.2902128676286827,
+  "train_f1": 0.4725749797352067,
+  "val_loss": 0.2906257595289295,
+  "val_f1": 0.4702194357366771,
+  "val_pr_auc": 0.43855151534080505,
+  "train_pr_auc": 0.4248698949813843
+}

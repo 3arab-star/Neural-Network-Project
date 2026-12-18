@@ -1,0 +1,6 @@
+{
+  "model": "mlp",
+  "source": "final_seed_42",
+  "threshold": 0.29225051403045654,
+  "selection": "validation F0.5"
+}

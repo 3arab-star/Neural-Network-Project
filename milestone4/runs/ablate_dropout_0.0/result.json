@@ -1,0 +1,32 @@
+{
+  "run_id": "ablate_dropout_0.0",
+  "role": "ablation",
+  "date_utc": "2026-12-18T19:29:05+00:00",
+  "author": "Project team",
+  "model": "mlp",
+  "split_seed": 42,
+  "config": {
+    "learning_rate": 0.001,
+    "batch_size": 256,
+    "optimizer": "adam",
+    "depth": 2,
+    "dropout": 0.0,
+    "activation": "relu",
+    "class_weights": false,
+    "l2": 0.0001,
+    "seed": 42,
+    "max_epochs": 20,
+    "patience": 4
+  },
+  "training_seconds": 4.461265999998432,
+  "parameters": 2177,
+  "epochs": 19,
+  "best_epoch": 15,
+  "threshold": 0.15476131439208984,
+  "train_loss": 0.2811593410487436,
+  "train_f1": 0.49161747343565526,
+  "val_loss": 0.28839241901548823,
+  "val_f1": 0.4815426997245179,
+  "val_pr_auc": 0.44101500511169434,
+  "train_pr_auc": 0.45849186182022095
+}
