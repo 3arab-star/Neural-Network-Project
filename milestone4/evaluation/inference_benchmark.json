@@ -1,0 +1,9 @@
+{
+  "samples": 20,
+  "warmup_samples": 1,
+  "mean_ms_per_sample": 60.05284499988193,
+  "median_ms_per_sample": 59.81869999959599,
+  "model_bytes": 54398,
+  "preprocessor_bytes": 11073,
+  "scope": "Raw row preprocessing and prediction; excludes loading; CPU, batch size 1"
+}
